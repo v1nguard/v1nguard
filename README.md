@@ -1,16 +1,13 @@
-## Hi there 👋
+<div align="center">
+  <img src="https://demolab.com" alt="Typing SVG" />
+</div>
 
-<!--
-**v1nguard/v1nguard** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🟢 Active Projects
+* **[Background Generator · Material You](https://github.com)** — Web & Android wallpaper generator with dynamic MD3 theming.
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠 Stack & Tools
+![HTML5](https://shields.io)
+![CSS3](https://shields.io)
+![JavaScript](https://shields.io)
+![Canvas API](https://shields.io)
+![Android](https://shields.io)
