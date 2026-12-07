@@ -1,13 +1,7 @@
 <div align="center">
-  <img src="https://demolab.com" alt="Typing SVG" />
+  <img src="banner.svg" alt="v1nguard terminal" />
 </div>
 
-### 🟢 Active Projects
-* **[Background Generator · Material You](https://github.com)** — Web & Android wallpaper generator with dynamic MD3 theming.
-
-### 🛠 Stack & Tools
-![HTML5](https://shields.io)
-![CSS3](https://shields.io)
-![JavaScript](https://shields.io)
-![Canvas API](https://shields.io)
-![Android](https://shields.io)
+<p align="center">
+  <code>// No manual coding. Just pure vibe-coding & AI experiments.</code>
+</p>
